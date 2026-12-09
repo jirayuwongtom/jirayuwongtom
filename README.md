@@ -14,12 +14,20 @@ this is my GitHub Profile
 </div>
 
 ###  My Contributions
-<div align="center">
+<!--<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jirayuwongtom/jirayuwongtom/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jirayuwongtom/jirayuwongtom/output/github-contribution-grid-snake.svg">
     <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/jirayuwongtom/jirayuwongtom/output/github-contribution-grid-snake.svg">
   </picture>
 </div>
+-->
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jirayuwongtom/jirayuwongtom/output-tetris/tetris-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jirayuwongtom/jirayuwongtom/output-tetris/tetris-contribution-graph.svg">
+    <img alt="Tetris Contribution Graph" src="https://raw.githubusercontent.com/jirayuwongtom/jirayuwongtom/output-tetris/tetris-contribution-graph.svg">
+  </picture>
+</div>
 
